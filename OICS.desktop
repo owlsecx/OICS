@@ -1,0 +1,14 @@
+#!/usr/bin/env xdg-open
+
+[Desktop Entry]
+Type=Application
+Version=1.0
+Name=OICS
+GenericName=ICS / SCADA / OT Security Auditor
+Comment=ICS/SCADA/OT offline security auditor & protocol intelligence — Modbus, DNP3, S7, EtherNet/IP, BACnet, OPC UA, IEC-104; packet decode, inventory audit, ATT&CK-ICS, IEC 62443 & SARIF
+Exec=OICS
+Icon=/usr/share/icons/Owl.png
+Terminal=true
+Categories=OScan;
+Keywords=OICS;owlsec;ICS;SCADA;OT;Modbus;DNP3;S7;OPC;BACnet;IEC62443;audit;
+StartupNotify=true

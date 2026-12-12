@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oics"
+version = "1.0.0"
+description = "ICS/SCADA/OT offline security auditor — industrial protocol knowledge base, offline packet decoders, OT asset-inventory audit mapped to MITRE ATT&CK for ICS / NIST 800-82 / IEC 62443, Purdue zone model, A+–F grade and SARIF export"
+readme = "README.md"
+requires-python = ">=3.8"
+license = { text = "GPL-3.0" }
+authors = [{ name = "khaled.s.haddad" }]
+keywords = ["ics", "scada", "ot", "modbus", "dnp3", "s7comm", "opc-ua", "iec62443", "attack-ics", "owlsec"]
+classifiers = [
+    "Environment :: Console",
+    "Intended Audience :: Information Technology",
+    "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
+
+[project.urls]
+Homepage = "https://owlsec.org"
+
+[project.scripts]
+OICS = "oics.entry_point:main"
+
+[tool.setuptools]
+packages = ["oics"]
