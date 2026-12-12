@@ -9,7 +9,7 @@
 # weighted A+…F risk grade and TXT/MD/JSON/CSV/SARIF export. Never
 # touches a live device or sends a packet. Standard library only.
 
-__version__ = "1.0.0"
+__version__ = "1.0"
 __author__  = "khaled.s.haddad"
 __website__ = "owlsec.org"
 __license__ = "GPL-3.0"
