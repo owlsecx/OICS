@@ -273,7 +273,7 @@ def module_about() -> None:
     info(f"Author  : {__author__}")
     info(f"Website : {__website__}")
     info(f"Config  : {_CONFIG_FILE}")
-    info(f"License : MIT")
+    info(f"License : GPL-3.0")
     print()
     section("What OICS does")
     hint("Offline ICS/SCADA/OT security auditor & protocol intelligence")
